@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**selingn6/selingn6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Selin! 👋
 
-Here are some ideas to get you started:
+🤖 Robotics and Artificial Intelligence Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a first-year Robotics and Artificial Intelligence
+student, passionate about technology, innovation,
+and intelligent systems.
+
+I'm at the beginning of my engineering journey,
+exploring programming, robotics, and artificial
+intelligence.
+
+### 🌱 Currently Learning
+- Programming fundamentals
+- Python
+- Basics of Robotics
+- Artificial Intelligence fundamentals
+
+### 🎯 My Interests
+- 🤖 Robotics
+- 🧠 Artificial Intelligence
+- 🚀 Autonomous Systems
+- 💻 Software Development
+
+### 📚 My Goals
+- Improve my programming skills
+- Build my first robotics projects
+- Explore AI technologies
+- Learn and develop new things every day
+
+⭐ Always learning, always improving!
